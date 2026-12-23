@@ -13,7 +13,7 @@ if TYPE_CHECKING:
     from ..routing import QuartRule  # noqa
 
 
-class ClientDisconnectedError(Exception):
+class ClientDisconnectedError(OSError):
     pass
 
 
